@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Delon Villarel Agnanta</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portofolio Delon Villarel Agnanta: UI/UX, web, aplikasi, game, ilustrasi, fotografi, dan 3D.">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="gambar/ilus-bebek.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="gaya.css">
+</head>
+<body>
+<a class="lompat" href="#karya">Langsung ke karya</a>
+
+<header class="atas">
+  <a href="index.html">Delon Villarel Agnanta</a>
+  <nav aria-label="Menu utama">
+    <a href="#karya">Karya</a>
+    <a href="#tentang">Tentang</a>
+    <a href="#kontak">Kontak</a>
+  </nav>
+</header>
+
+<main>
+  <section class="pembuka">
+    <h1 class="nama" aria-label="Portofolio Delon Villarel Agnanta">
+      <span class="h" aria-hidden="true">p</span><span class="h" aria-hidden="true">o<i><img class="bebek" src="gambar/ilus-bebek.webp" alt="" width="591" height="802"></i></span><span class="h" aria-hidden="true">r</span><span class="h" aria-hidden="true">t</span><span class="h" aria-hidden="true">o<i><img class="cangkir" src="gambar/ilus-cangkir.svg" alt="" width="352" height="398"></i></span><span class="h" aria-hidden="true">f</span><span class="h" aria-hidden="true">o</span><span class="h" aria-hidden="true">l</span><span class="h" aria-hidden="true">i</span><span class="h" aria-hidden="true">o<i><img class="kapal" src="gambar/ilus-kapal.svg" alt="" width="120" height="190"></i></span>
+    </h1>
+    <div class="kenalan">
+      <p class="besar">Saya merancang tampilan, menggambar ilustrasinya, dan membangunnya jadi web, aplikasi, dan game.</p>
+    </div>
+  </section>
+
+  <section id="karya" class="pilihan" aria-labelledby="j-pilihan">
+    <h2 id="j-pilihan">Karya pilihan</h2>
+    <div class="petak" id="petak"></div>
+  </section>
+
+  <section class="semua" aria-labelledby="j-semua">
+    <div class="kepala">
+      <h2 id="j-semua">Semua karya</h2>
+      <div class="saklar" role="group" aria-label="Pilih tampilan">
+        <button type="button" id="t-daftar" aria-pressed="true">Daftar</button>
+        <button type="button" id="t-grid" aria-pressed="false">Grid</button>
+      </div>
+    </div>
+    <div id="semua" class="daftar"></div>
+  </section>
+
+  <section id="tentang" class="tentang" aria-labelledby="j-tentang">
+    <h2 id="j-tentang">Tentang</h2>
+    <img class="potret" src="gambar/potret-delon.webp" alt="Potret hitam putih Delon berkacamata, sisi kirinya terpecah seperti dilihat lewat kaca bergaris" width="1000" height="1120" loading="lazy">
+    <div class="cerita">
+      <p class="besar">Saya suka proyek yang butuh gambar dan kode sekaligus.</p>
+      <p>Saya Delon, mahasiswa Teknik Informatika di Universitas Surabaya. Karya saya macam-macam: riset dan aplikasi untuk tugas akhir, web konsultasi kesehatan, buku cerita anak, game yang semua bentuknya digambar lewat kode, sampai foto pertandingan futsal.</p>
+      <p>Di luar kelas, saya memegang publikasi dan dokumentasi UKM Sepak Bola dan Futsal Ubaya, dan ikut menangani beberapa event futsal.</p>
+      <a class="tombol" id="cv" download>Unduh CV (PDF)</a>
+      <dl>
+        <div><dt>Desain</dt><dd>UI/UX, branding, ilustrasi, tata letak, animasi 3D</dd></div>
+        <div><dt>Pengembangan</dt><dd>Laravel, PHP, MySQL, JavaScript, Kotlin, Flutter, GameMaker</dd></div>
+        <div><dt>Alat desain</dt><dd>Figma, Illustrator, Photoshop, Affinity, Canva, Blender</dd></div>
+        <div><dt>Fotografi</dt><dd>Dokumentasi olahraga dan acara</dd></div>
+        <div><dt>Bahasa</dt><dd>Indonesia (aktif), Inggris (pasif)</dd></div>
+      </dl>
+    </div>
+    <div class="jejak">
+      <div><h3>Pengalaman</h3><ol id="pengalaman"></ol></div>
+      <div><h3>Pendidikan</h3><ol id="pendidikan"></ol></div>
+    </div>
+  </section>
+</main>
+
+<footer id="kontak" class="kontak">
+  <div class="ajakan">
+    <h2>Punya proyek atau lowongan? Kirim pesan saja.</h2>
+    <ul id="tautan"></ul>
+  </div>
+  <p class="nama ujung" aria-hidden="true"><span class="h">d</span><span class="h">e</span><span class="h">l</span><span class="h">o</span><span class="h">n</span></p>
+</footer>
+
+<div id="intip" aria-hidden="true"></div>
+<script src="data.js"></script>
+<script src="utama.js"></script>
+</body>
+</html>
